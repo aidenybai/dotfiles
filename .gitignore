@@ -1,0 +1,12 @@
+.DS_Store
+*.local
+*.secret
+*.bak
+
+# Never commit authentication material.
+.npmrc
+config/gh/.config/gh/hosts.yml
+config/ssh/
+**/credentials*
+**/*token*
+**/*secret*

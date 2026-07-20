@@ -1,0 +1,13 @@
+[init]
+	defaultBranch = main
+[user]
+	name = Aiden Bai
+	email = aiden@million.dev
+[pull]
+	rebase = true
+[credential "https://github.com"]
+	helper =
+	helper = !gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !gh auth git-credential

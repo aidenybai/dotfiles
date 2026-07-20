@@ -1,0 +1,157 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+{
+  "edit_predictions": {
+    "provider": "zed",
+    "allow_data_collection": "no"
+  },
+  "cli_default_open_behavior": "existing_window",
+  "disable_ai": true,
+  "global_lsp_settings": {
+    "button": false
+  },
+  "status_bar": {
+    "experimental.show": false,
+    "active_language_button": false
+  },
+  "debugger": {
+    "button": false
+  },
+  "outline_panel": {
+    "button": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "git_panel": {
+    "button": false
+  },
+  "agent": {
+    "enabled": false,
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "search": {
+    "button": false
+  },
+  "diagnostics": {
+    "button": false
+  },
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": true,
+    "anthropic_retention": false
+  },
+  "agent_servers": {
+    "cursor": {
+      "type": "registry"
+    }
+  },
+
+  // Fonts (Cursor: Geist Mono 16, lineHeight 36 -> 2.25x, ligatures ss01-ss08 + calt + dlig)
+  "buffer_font_family": "Geist Mono",
+  "buffer_font_size": 18.0,
+  "buffer_line_height": { "custom": 2.25 },
+  "buffer_font_features": {
+    "calt": true,
+    "dlig": true,
+    "ss01": true,
+    "ss02": true,
+    "ss03": true,
+    "ss04": true,
+    "ss05": true,
+    "ss06": true,
+    "ss07": true,
+    "ss08": true
+  },
+  "ui_font_family": "Geist Mono",
+  "ui_font_size": 16.0,
+
+  // Theme (Cursor: Vesper, no auto color scheme). Install via: extensions -> "Vesper".
+  "theme": {
+    "mode": "dark",
+    "light": "One Light",
+    "dark": "Vesper"
+  },
+
+  // Recolor Vesper's cyan/mint (#99FFE4) to white everywhere it appears.
+  "experimental.theme_overrides": {
+    "created": "#FFFFFFff",
+    "success": "#FFFFFFff",
+    "syntax": {
+      "string": { "color": "#FFFFFF" },
+      "string.regex": { "color": "#FFFFFF" },
+      "string.special": { "color": "#FFFFFF" },
+      "string.special.symbol": { "color": "#FFFFFF" },
+      "text.literal": { "color": "#FFFFFF" }
+    }
+  },
+
+  "vim_mode": true,
+  "relative_line_numbers": true,
+  "cursor_blink": false,
+  "current_line_highlight": "gutter",
+  "show_wrap_guides": false,
+  "indent_guides": { "enabled": false },
+  "tab_bar": { "show": false },
+  "toolbar": {
+    "breadcrumbs": false,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false,
+    "code_actions": false
+  },
+  "scrollbar": {
+    "show": "auto",
+    "cursors": false,
+    "git_diff": false,
+    "search_results": false,
+    "selected_symbol": false,
+    "diagnostics": "none"
+  },
+  "minimap": { "show": "auto" },
+  "gutter": {
+    "folds": false,
+    "code_actions": false,
+    "runnables": false
+  },
+  "git": {
+    "git_gutter": "hide",
+    "inline_blame": { "enabled": false }
+  },
+  "inlay_hints": { "enabled": false },
+  "auto_signature_help": false,
+  "project_panel": {
+    "button": false,
+    "indent_guides": { "show": "never" },
+    "scrollbar": { "show": "never" }
+  },
+
+  "soft_wrap": "editor_width",
+  "tab_size": 2,
+  "vertical_scroll_margin": 1,
+  "linked_edits": true,
+  "use_autoclose": true,
+  "restore_on_startup": "none",
+  "remove_trailing_whitespace_on_save": true,
+  "ensure_final_newline_on_save": true,
+  "format_on_save": "off",
+  "prettier": {
+    "singleQuote": true,
+    "arrowParens": "always"
+  },
+  "terminal": {
+    "button": false,
+    "font_family": "Geist Mono",
+    "font_size": 18.0,
+    "line_height": "standard",
+    "font_features": {
+      "calt": false,
+      "dlig": false,
+      "liga": false
+    }
+  }
+}

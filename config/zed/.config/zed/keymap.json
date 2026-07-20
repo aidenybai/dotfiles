@@ -1,0 +1,33 @@
+// Ported from Cursor keybindings.json (closest Zed equivalents).
+[
+  {
+    "bindings": {
+      "cmd-left": "pane::GoBack",
+      "cmd-right": "pane::GoForward",
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePreviousItem",
+      "cmd-i": "agent::ToggleFocus",
+      "alt-cmd-s": "workspace::ToggleLeftDock",
+      "ctrl-escape": "workspace::ToggleBottomDock",
+      "cmd-m": "workspace::ToggleCenteredLayout",
+      "shift-alt-cmd-n": "workspace::NewFile"
+    }
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-`": "workspace::ToggleBottomDock",
+      "cmd-b": "workspace::ToggleRightDock",
+      "cmd-shift-g": "git_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "ProjectPanel",
+    "bindings": {
+      "enter": "project_panel::Open",
+      "f2": "project_panel::Rename",
+      "cmd-n": "project_panel::NewFile",
+      "alt-cmd-n": "project_panel::NewDirectory"
+    }
+  }
+]

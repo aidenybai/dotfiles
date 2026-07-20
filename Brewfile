@@ -1,0 +1,68 @@
+tap "kitlangton/tap"
+tap "steipete/tap"
+tap "wix-incubator/brew", "https://github.com/wix-incubator/homebrew-brew.git"
+tap "wix/brew", "https://github.com/wix-incubator/homebrew-brew.git"
+
+# Shell and terminal tools
+brew "bat"
+brew "btop"
+brew "coreutils"
+brew "difftastic"
+brew "fish"
+brew "fzf"
+brew "jq"
+brew "lazygit"
+brew "neovim"
+brew "ripgrep"
+brew "starship"
+brew "tmux"
+brew "tree"
+
+# Source control and automation
+brew "actionlint"
+brew "gh"
+brew "git-filter-repo"
+brew "git-lfs"
+
+# Languages and build tools
+brew "binaryen"
+brew "cocoapods"
+brew "gleam"
+brew "go"
+brew "gradle"
+brew "node"
+brew "node@22"
+brew "openjdk@21"
+brew "openjdk@25"
+brew "pnpm"
+brew "vercel-cli"
+
+# Containers, services, and cloud
+brew "awscli"
+brew "colima"
+brew "docker"
+brew "docker-compose"
+brew "mkcert"
+brew "mysql"
+
+# Media and utility tools
+brew "apfel"
+brew "blueutil"
+brew "croc"
+brew "dumbpipe"
+brew "ffmpeg"
+brew "ghostscript"
+brew "imagemagick"
+brew "imessage-exporter"
+brew "magic-wormhole"
+brew "whisper-cpp"
+brew "woff2"
+brew "yt-dlp"
+
+# Desktop applications
+cask "alt-tab"
+cask "codex"
+cask "codexbar"
+cask "copilot-cli"
+cask "orbstack"
+cask "slack"
