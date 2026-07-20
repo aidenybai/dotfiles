@@ -1,7 +1,5 @@
 set -gx GOPATH "$HOME/go"
 fish_add_path "$HOME/.cargo/bin" "$GOPATH/bin" "$HOME/.local/bin"
-fish_add_path "$HOME/.grok/bin" "$HOME/.opencode/bin"
-fish_add_path "$HOME/.codeium/windsurf/bin"
 
 set -gx BUN_INSTALL "$HOME/.bun"
 fish_add_path "$BUN_INSTALL/bin"
