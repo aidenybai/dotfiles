@@ -56,7 +56,7 @@ if [ "$dry_run" = true ]; then
   exit 0
 fi
 
-if pgrep -qaf 'MacOS/rex server run'; then
+if pgrep -qaf "^$rex server run"; then
   printf 'A Rex server is running. Stop it first with: rex server stop\n' >&2
   printf 'This ends every open Rex session.\n' >&2
   exit 1
