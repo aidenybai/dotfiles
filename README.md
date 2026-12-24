@@ -51,6 +51,22 @@ grep -qxF /opt/homebrew/bin/fish /etc/shells || echo /opt/homebrew/bin/fish | su
 chsh -s /opt/homebrew/bin/fish
 ```
 
+## Rex server on a Mac with no desktop login
+
+macOS runs your processes in the `Background` session until you log in at the
+desktop. There, they can use only 6 of the 18 cores of an M5 Max. Check the
+session with `launchctl managername`.
+
+`rex-daemon.sh` runs the Rex server as a launchd daemon with `ProcessType`
+`Interactive`. Pass the options of `rex server run` after `--`:
+
+```sh
+./rex-daemon.sh --dry-run -- --tailscale --tailscale-hostname <name>
+```
+
+Before you install it, remove any cron job or LaunchAgent that runs
+`rex server start`, and stop the server from a shell outside Rex.
+
 ## Layout
 
 Each directory below `config/` mirrors paths relative to `$HOME`. Add a new
